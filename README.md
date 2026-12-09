@@ -14,4 +14,4 @@ If you want to contribute, request access to be a translator here: https://crowd
 
 ## Donate
 Support the DankChat development and get a dank badge next to your name  
-https://streamelements.com/flex3rs/tip
+https://streamelements.com/flex3rs/tip 
